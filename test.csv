@@ -1,0 +1,4 @@
+id:long,name:keyword,score:double,active:boolean
+1,Alice,95.5,true
+2,Bob,87.3,false
+3,Carol,91.0,true
